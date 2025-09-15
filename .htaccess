@@ -1,0 +1,7 @@
+Options All -Indexes
+
+RewriteEngine On
+
+# URL amigables básicas: /ruta -> index.php?ruta=ruta
+RewriteRule ^([A-Za-z0-9_\-/]+)$ index.php?ruta=$1 [L,QSA]
+
